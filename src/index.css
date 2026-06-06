@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  /* Font theme */
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --color-primary: #ffffff;
+  --color-accent: #c9a96e;
+  --color-surface: #000000;
+  --color-muted: #7a8394;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-primary);
+  background-color: var(--color-surface);
+}
+
+h1,
+h4 {
+  font-family: var(--font-heading);
+}
+
+h2 {
+  font-family: var(--font-body);
+}
